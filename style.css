@@ -1,0 +1,566 @@
+@import "tailwindcss";
+:root {
+  font:
+    14px/1.55 "Segoe UI",
+    Arial,
+    sans-serif;
+}
+body {
+  --bg: #0b0d15;
+  --panel: #131621;
+  --border: #292d40;
+  --text: #f1f3ff;
+  --muted: #a1aac1;
+  --accent: #ac9aff;
+  background: var(--bg);
+  color: var(--text);
+  color-scheme: dark;
+}
+body.light {
+  --bg: #f6f7fc;
+  --panel: white;
+  --border: #dce0ed;
+  --text: #161933;
+  --muted: #505d74;
+  --accent: #6044ce;
+  color-scheme: light;
+}
+button,
+select,
+summary,
+tr,
+rect.recharts-rectangle {
+  cursor: pointer;
+}
+button,
+select,
+input {
+  border-radius: 7px;
+  padding: 7px 10px;
+}
+button,
+header,
+nav,
+.row,
+.bar,
+.drop,
+.privacy,
+i,
+strong {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+button:hover,
+summary:hover,
+tbody tr:hover,
+.active {
+  background: #8975ff1c;
+  color: var(--accent);
+}
+svg:not(.helix):not(.react-flow svg):not(.recharts-surface):not(
+    .monaco-editor svg
+  ) {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+input,
+select,
+section,
+.card,
+.metrics button,
+.issue,
+.pop {
+  background: var(--panel);
+  border: 1px solid var(--border);
+}
+header,
+nav,
+.bar {
+  border-bottom: 1px solid var(--border);
+  padding: 8px 2vw;
+}
+header {
+  height: 66px;
+  padding: 0 5vw;
+}
+.brand {
+  font-weight: 750;
+  font-size: 21px;
+  letter-spacing: -0.9px;
+  gap: 0;
+  padding: 0;
+}
+.brand svg {
+  width: 31px !important;
+  height: 31px !important;
+  margin-right: 7px;
+  color: var(--accent);
+}
+span:not(.monaco-editor span) {
+  color: inherit;
+}
+.brand span,
+.hero span {
+  color: var(--accent) !important;
+}
+.privacy {
+  margin-right: 15px;
+}
+.privacy svg {
+  color: #48c8a9;
+}
+small,
+p {
+  color: var(--muted);
+}
+small {
+  font-size: 13px;
+}
+p {
+  margin: 10px 0 18px;
+}
+main,
+article {
+  max-width: 1130px;
+  margin: auto;
+  padding: 0 32px 50px;
+}
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: clamp(270px, 34vh, 390px);
+}
+.hero > div {
+  z-index: 1;
+}
+.hero p {
+  font-size: 16px;
+  margin: 18px 0 0;
+  line-height: 1.7;
+}
+h1 {
+  font-size: clamp(32px, 3.7vw, 52px);
+  font-weight: 680;
+  line-height: 1.12;
+  letter-spacing: -0.052em;
+}
+.helix {
+  position: absolute;
+  width: 46%;
+  right: -1%;
+  background: radial-gradient(ellipse, #685aff1a, transparent 70%);
+}
+h2 {
+  font-size: 20px;
+  font-weight: 620;
+  letter-spacing: -0.5px;
+}
+.drop {
+  background: linear-gradient(110deg, #7966ff0c, #776eff06);
+  border: 1px dashed #8673e997;
+  border-radius: 14px;
+  padding: 32px;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.drop i,
+.card i {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 11px;
+  background: #8573ff1c;
+  color: var(--accent);
+}
+i svg {
+  width: 24px !important;
+  height: 24px !important;
+}
+.primary,
+.outlineBtn {
+  padding: 11px 17px;
+}
+.primary,
+.primary:hover {
+  background: #7153e3;
+  color: white;
+}
+.primary:hover {
+  background: #8066ee;
+}
+.outlineBtn {
+  border: 1px solid var(--border);
+  background: var(--panel);
+}
+.demoTitle {
+  margin: 36px 0 16px;
+}
+.cards,
+.metrics,
+.charts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.card {
+  display: block;
+  text-align: left;
+  border-radius: 13px;
+  padding: 24px;
+  transition: 0.2s;
+}
+.card:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+  color: var(--text);
+}
+.row {
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+.card small {
+  font: 12px monospace;
+}
+.card p {
+  margin: 3px 0 23px;
+}
+.card strong {
+  color: var(--accent);
+  font-weight: 550;
+}
+.c0 i {
+  color: #57cbb4;
+  background: #4ccdb318;
+}
+.c1 i {
+  color: #629ffc;
+  background: #599bff18;
+}
+nav {
+  overflow: auto;
+  height: 56px;
+  white-space: nowrap;
+}
+nav select {
+  margin-left: auto;
+}
+.workspace {
+  display: flex;
+  height: calc(100dvh - 122px);
+  position: relative;
+}
+aside {
+  background: var(--panel);
+  padding: 0 15px 20px;
+  width: 232px;
+  max-width: 40vw;
+  min-width: 155px;
+  overflow: auto;
+  resize: horizontal;
+  border-right: 1px solid var(--border);
+  overflow-wrap: anywhere;
+}
+.right {
+  direction: rtl;
+  border-left: 1px solid var(--border);
+  width: 260px;
+}
+.right > div {
+  direction: ltr;
+}
+aside input {
+  width: 100%;
+  margin-bottom: 12px;
+}
+aside button,
+summary {
+  padding: 5px;
+  text-align: left;
+  font-size: 13px;
+}
+summary svg {
+  display: inline;
+}
+.tree .tree {
+  padding-left: 10px;
+  border-left: 1px solid var(--border);
+}
+h3 {
+  font-size: 12px;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 600;
+  margin: 21px 0 11px;
+}
+h4,
+b {
+  font-weight: 600;
+}
+.center {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1;
+}
+.canvas {
+  flex: 1;
+  min-height: 280px;
+}
+.bar {
+  padding: 7px 10px;
+  font-size: 13px;
+  flex-wrap: wrap;
+}
+.bar b {
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  width: 50px;
+}
+.bar details {
+  position: relative;
+}
+.pop {
+  position: absolute;
+  right: 0;
+  z-index: 12;
+  padding: 10px;
+  width: 175px;
+  max-height: 300px;
+  overflow: auto;
+}
+.pop input {
+  width: 100%;
+}
+.react-flow .react-flow__node-default {
+  width: 176px;
+  height: 62px;
+  text-align: left;
+  color: var(--text);
+  background: var(--panel);
+  border-radius: 9px;
+}
+.node {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.node div {
+  min-width: 0;
+}
+.node strong,
+.node small {
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.node strong {
+  font-size: 14px;
+}
+.node small {
+  font-size: 11px;
+}
+.react-flow__controls button {
+  color: #222;
+}
+.react-flow__minimap {
+  opacity: 0.7;
+}
+article {
+  padding-top: 28px;
+  overflow-wrap: anywhere;
+}
+section,
+.metrics button,
+.issue {
+  border-radius: 11px;
+  padding: 17px;
+  margin: 10px 0;
+}
+.metrics button,
+.issue {
+  display: block;
+  text-align: left;
+}
+.metrics b {
+  display: block;
+  font-size: 24px;
+}
+.metrics {
+  gap: 8px;
+}
+.metrics button {
+  margin: 0;
+}
+.metrics,
+.charts {
+  margin-top: 20px;
+}
+.issue,
+.issue small,
+table {
+  width: 100%;
+  display: block;
+}
+.issue strong {
+  color: var(--accent);
+}
+table {
+  display: table;
+  text-align: left;
+}
+td,
+th {
+  border-bottom: 1px solid var(--border);
+  padding: 10px;
+}
+.overlay,
+[role="alert"] {
+  position: fixed;
+  inset: 0;
+  background: #05061799;
+  display: grid;
+  place-items: center;
+  z-index: 50;
+}
+.overlay section {
+  max-width: 85vw;
+  overflow-wrap: anywhere;
+}
+[role="alert"] {
+  inset: auto 10px 15px;
+  background: #862b48;
+  color: white;
+  display: flex;
+  padding: 12px;
+  justify-content: center;
+}
+@media (max-width: 850px) {
+  .helix {
+    opacity: 0.2;
+  }
+  .privacy,
+  .react-flow__minimap {
+    display: none;
+  }
+  .charts,
+  .cards {
+    grid-template-columns: 1fr;
+  }
+  .workspace {
+    overflow: auto;
+  }
+  aside {
+    position: absolute;
+    top: 52px;
+    bottom: 0;
+    max-width: 85vw;
+    z-index: 15;
+  }
+  .right {
+    right: 0;
+  }
+  header {
+    padding: 0 10px;
+    gap: 3px;
+  }
+  header select {
+    min-width: 0;
+    max-width: 35vw;
+  }
+  main,
+  article {
+    padding: 0 16px 30px;
+  }
+  .drop {
+    padding: 16px;
+    gap: 7px;
+  }
+  .drop .grow {
+    width: 70%;
+  }
+  .drop button {
+    padding: 9px;
+  }
+  .hero p {
+    font-size: 14px;
+  }
+  .metrics {
+    grid-template-columns: 1fr 1fr;
+  }
+  td,
+  th {
+    padding: 4px;
+    font-size: 11px;
+  }
+  .card {
+    padding: 17px;
+  }
+  .hero {
+    min-height: 250px;
+  }
+  .hero br {
+    display: none;
+  }
+  .hero span:before {
+    content: " ";
+  }
+  .brand {
+    font-size: 17px;
+  }
+  .bar {
+    gap: 3px;
+  }
+  .canvas {
+    min-height: 400px;
+  }
+}
+.react-flow .react-flow__node-default {
+  padding: 10px;
+  border: 1px solid var(--border);
+}
+.react-flow__controls {
+  background: white;
+}
+.react-flow__controls button {
+  padding: 4px;
+}
+.react-flow__controls svg {
+  width: 14px;
+  height: 14px;
+}
+.react-flow__minimap {
+  border-radius: 8px;
+  overflow: hidden;
+}
+.canvas {
+  padding: 18px 12px;
+  background-image: radial-gradient(#7986ad29 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+.react-flow__background {
+  opacity: 0.25;
+}
+.center {
+  overflow: hidden;
+}
+.react-flow__controls button svg {
+  fill: #26314a;
+}
+.bar small {
+  margin-left: auto;
+}
+.node svg {
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+}
+.node div {
+  flex: 1;
+}
