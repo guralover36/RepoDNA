@@ -10,7 +10,7 @@ RepoDNA turns a local folder or ZIP into an interactive dependency map. Investig
 
 Open the application and choose **Explore Demo** on Market API, Storefront or Market Stack. Each demo is a source fixture analyzed on demand. In Market API, follow the cycle between pricing and discounts. Select a file, inspect its imports, then choose **View source**. Try **Diagnostics** to jump to the specific import. The fixtures illustrate architecture and are never executed.
 
-There is no public instance linked yet. Once deployed, the Pages workflow shows the live URL in the repository's deployment environment.
+[Open RepoDNA live](https://guralover36.github.io/RepoDNA/)
 
 ![Market API dependency graph in the production build](docs/graph.png)
 
